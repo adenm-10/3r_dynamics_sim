@@ -1,0 +1,84 @@
+name: rmc_p2
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+dependencies:
+  # Python
+  - python=3.11
+  
+  # Core Scientific Computing
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - plotly
+  
+  # Machine Learning & Deep Learning
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1  # Adjust based on your CUDA version
+  - scikit-learn
+  - xgboost
+  - lightgbm
+  
+  # Computer Vision
+  - opencv
+  - pillow
+  - imageio
+  - scikit-image
+  
+  # Robotics Libraries
+  - pybullet
+  - trimesh
+  - pyrealsense2
+  
+  # 3D Visualization & Processing
+  - open3d
+  - vtk
+  - pyvista
+  
+  # Numerical & Optimization
+  - sympy
+  - cvxpy
+  - numba
+  
+  # Utils & Tools
+  - jupyter
+  - jupyterlab
+  - ipython
+  - notebook
+  - tqdm
+  - click
+  - pyyaml
+  - h5py
+  - zarr
+  
+  # Development Tools
+  - pytest
+  - black
+  - flake8
+  - mypy
+  - ipdb
+  
+  # Package Management
+  - pip
+  
+  # Pip packages (for packages not available in conda)
+  # - pip:
+    # - gymnasium  # Modern OpenAI Gym replacement
+    # - stable-baselines3
+    # - wandb
+    # - tensorboard
+    # - einops
+    # - hydra-core
+    # - pytorch3d
+    # - transformers
+    # - diffusers
+    # - accelerate
+    # - pinocchio  # Robot kinematics/dynamics
+    # - mujoco
+    # - dm-control
+    # - isaacgym  # If you have access
